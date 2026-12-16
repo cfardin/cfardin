@@ -168,7 +168,7 @@
       <rect class="" x="0" y="0" width="528" height="260" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
       
       <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> cfardin@github </tspan><tspan fill="#3d444d">───────────────────────────────────────────</tspan></text>
-<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">.........................</tspan><tspan fill="#c9d1d9"> 2 years, 6 months, 1 day</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">........................</tspan><tspan fill="#c9d1d9"> 2 years, 6 months, 2 days</tspan></text>
 <text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">.....</tspan><tspan fill="#c9d1d9"> TypeScript, JavaScript, Python, Java, C++</tspan></text>
 <text x="12" y="82" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">──────────────────────────────────────────────────</tspan></text>
 <text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Website: </tspan><tspan fill="#484f58">...........</tspan><tspan fill="#c9d1d9"> https://cfardin-portfolio.vercel.app/</tspan></text>
@@ -176,7 +176,7 @@
 <text x="12" y="136" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Email: </tspan><tspan fill="#484f58">...............................</tspan><tspan fill="#c9d1d9"> cfardin51@gmail.com</tspan></text>
 <text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">─────────────────────────────────────────────</tspan></text>
 <text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 40</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">.................</tspan><tspan fill="#79c0ff"> 4</tspan></text>
-<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 393</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 15</tspan></text>
+<text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">.............</tspan><tspan fill="#79c0ff"> 379</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 15</tspan></text>
   
     </g>
   
@@ -189,10 +189,10 @@
       
       
     <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
-    <rect x="24" y="52" width="192.24242424242422" height="8" fill="#f1e05a" rx="2" /><rect x="216.24242424242422" y="52" width="113.37373737373737" height="8" fill="#563d7c" rx="2" /><rect x="329.6161616161616" y="52" width="98.58585858585859" height="8" fill="#e34c26" rx="2" /><rect x="428.2020202020202" y="52" width="44.36363636363637" height="8" fill="#f34b7d" rx="2" /><rect x="472.5656565656566" y="52" width="39.43434343434344" height="8" fill="#3178c6" rx="2" />
+    <rect x="24" y="52" width="199.18367346938777" height="8" fill="#f1e05a" rx="2" /><rect x="223.18367346938777" y="52" width="114.53061224489797" height="8" fill="#563d7c" rx="2" /><rect x="337.7142857142857" y="52" width="99.59183673469389" height="8" fill="#e34c26" rx="2" /><rect x="437.30612244897964" y="52" width="44.816326530612244" height="8" fill="#f34b7d" rx="2" /><rect x="482.12244897959187" y="52" width="29.877551020408163" height="8" fill="#3178c6" rx="2" />
       <g transform="translate(24, 80)">
         <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">39%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">41%</tspan></text>
       </g>
     
       <g transform="translate(268, 80)">
@@ -212,7 +212,7 @@
     
       <g transform="translate(24, 128)">
         <circle cx="6" cy="-4" r="4" fill="#3178c6" />
-        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">8%</tspan></text>
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">6%</tspan></text>
       </g>
     
   
